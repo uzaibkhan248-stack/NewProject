@@ -1,0 +1,32 @@
+# Identity-Preserving Image Generation Requirements
+# =================================================
+
+# Core ML frameworks
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Diffusion models
+diffusers>=0.25.0
+transformers>=4.36.0
+accelerate>=0.25.0
+
+# Face analysis
+insightface>=0.7.3
+onnxruntime-gpu>=1.16.0
+
+# Image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# ControlNet auxiliaries
+controlnet-aux>=0.0.7
+
+# Hugging Face Hub
+huggingface_hub>=0.20.0
+
+# Memory optimization (optional but recommended)
+xformers>=0.0.23
+
+# Additional utilities
+safetensors>=0.4.0
